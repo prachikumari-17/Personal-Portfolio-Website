@@ -13,8 +13,7 @@ A minimal, responsive personal portfolio website built with pure HTML5, CSS3, an
 - **Email:** [p.07akumari@gmail.com](mailto:p.07akumari@gmail.com)
 - **GitHub:** [github.com/prachikumari-17](https://github.com/prachikumari-17)
 - **LinkedIn:** [linkedin.com/in/prachi-kumari-8b872a393](https://www.linkedin.com/in/prachi-kumari-8b872a393)
-- **Portfolio Repository:** `[Placeholder: Add repository URL here]`
-
+  
 ## Project Description
 
 This portfolio presents Prachi Kumari's background, campus leadership experience, technical skills, projects, academic record, spoken languages, and contact details using varied, balanced editorial layouts on a warm ivory and muted sage green palette.
