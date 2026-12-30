@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal portfolio of Prachi Kumari — Information Technology undergraduate at Thakur College of Engineering and Technology (TCET) and aspiring frontend developer.">
+  <title>Prachi Kumari — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Accessible shortcut for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Responsive Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Prachi Kumari, back to home">
+        <span class="brand-mark" aria-hidden="true">PK</span>
+        <span class="brand-name">Prachi Kumari</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav"
+        aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- 1. Home / Hero Section (Asymmetric Split Layout) -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">B.E. Information Technology &middot; 2025–2029</p>
+          <h1 class="hero-title" id="hero-title">Prachi Kumari</h1>
+          <p class="hero-subtitle">
+            Information Technology Undergraduate <span class="sep" aria-hidden="true">|</span> Aspiring Frontend
+            Developer
+          </p>
+          <p class="hero-description">
+            Studying at Thakur College of Engineering and Technology (TCET),
+            building foundations in web development, programming, problem
+            solving, and data structures while contributing to student tech
+            communities.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            <a href="mailto:p.07akumari@gmail.com" class="hero-email-link">
+              p.07akumari@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-dossier" aria-label="Profile snapshot">
+          <div class="dossier-header">
+            <span class="dossier-label">At a Glance</span>
+            <span class="dossier-year">2025–2029</span>
+          </div>
+          <dl class="dossier-list">
+            <div class="dossier-row">
+              <dt>Degree</dt>
+              <dd>B.E. in Information Technology</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>College</dt>
+              <dd>Thakur College of Engineering and Technology (TCET)</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Current Role</dt>
+              <dd>Technical Head, Tech Catalyst</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Average CGPA (Sem 1-3)</dt>
+              <dd class="dossier-metric">9.27</dd>
+            </div>
+            <div class="dossier-row">
+              <dt>Focus Areas</dt>
+              <dd>DSA &amp; Full Stack Development</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me Section -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-header">
+          <span class="section-index">01 / About</span>
+          <h2 class="section-title" id="about-heading">
+            Building strong fundamentals in code and the web.
+          </h2>
+        </div>
+
+        <div class="about-body">
+          <p class="lead-text">
+            I am an Information Technology undergraduate at Thakur College of
+            Engineering and Technology (TCET), pursuing a B.E. in Information
+            Technology (2025–2029).
+          </p>
+          <p>
+            My interests lie in programming, web development, problem solving,
+            data structures and algorithms (DSA), and learning new technologies.
+            I focus on writing clear, structured code and designing clean,
+            responsive interfaces that work smoothly across devices.
+          </p>
+          <p>
+            Alongside academics, I stay involved in campus communities—currently
+            serving as Technical Head at Tech Catalyst, TCET—where I collaborate
+            with peers to support technical events and initiatives.
+          </p>
+
+          <dl class="about-facts">
+            <div class="fact-item">
+              <dt>Branch</dt>
+              <dd>Information Technology</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Academic Period</dt>
+              <dd>2025–2029</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Interests</dt>
+              <dd>Web Dev, DSA &amp; Problem Solving</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Experience Section (Tonal Band + Vertical Timeline) -->
+    <section class="section section-band" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">02 / Experience</span>
+          <h2 class="section-title" id="experience-heading">Experience &amp; Campus Roles</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item is-current">
+            <div class="timeline-meta">
+              <p class="timeline-date">June 2026 – Present</p>
+              <span class="status-badge">Current</span>
+            </div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Technical Head</h3>
+              <p class="timeline-org">Tech Catalyst, TCET</p>
+              <ul class="bullet-list">
+                <li>Managed technical operations for the Tech Catalyst student community.</li>
+                <li>Designed and maintained Google Forms for registrations and event management.</li>
+                <li>Coordinated with the core team to support technical events and initiatives.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-meta">
+              <p class="timeline-date">October 2025 – May 2026</p>
+            </div>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <h3 class="timeline-role">Executive Organizing Committee</h3>
+              <p class="timeline-org">Axios EDIC, TCET</p>
+              <ul class="bullet-list">
+                <li>Assisted in organizing E-Summit.</li>
+                <li>Collaborated with the team during event execution.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section (2×2 Structured Grid — No Ratings or Bars) -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <span class="section-index">03 / Skills</span>
+            <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+          </div>
+          <p class="section-note">
+            Organized by area of study and hands-on practice.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group">
+            <span class="group-index">01</span>
+            <h3 class="skill-group-title">Programming Languages</h3>
+            <ul class="tag-list">
+              <li>C</li>
+              <li>C++</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <span class="group-index">02</span>
+            <h3 class="skill-group-title">Web Development</h3>
+            <ul class="tag-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <span class="group-index">03</span>
+            <h3 class="skill-group-title">Core Concepts</h3>
+            <ul class="tag-list">
+              <li>Data Structures</li>
+              <li>Arrays</li>
+              <li>2D Arrays</li>
+              <li>Problem Solving</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <span class="group-index">04</span>
+            <h3 class="skill-group-title">Tools</h3>
+            <ul class="tag-list">
+              <li>Visual Studio Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section (Featured Showcase + Expandable Upcoming Slots) -->
+    <section class="section section-band" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <span class="section-index">04 / Projects</span>
+            <h2 class="section-title" id="projects-heading">Selected Projects</h2>
+          </div>
+          <p class="section-note">
+            This portfolio itself is built purely with HTML5, CSS3, and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <!-- Featured Project 01 -->
+        <article class="project-featured">
+          <!-- Pure CSS architectural wireframe preview (no stock images or illustrations) -->
+          <div class="project-preview" aria-hidden="true">
+            <div class="wireframe-window">
+              <div class="wireframe-bar">
+                <span class="wf-dot"></span>
+                <span class="wf-dot"></span>
+                <span class="wf-dot"></span>
+                <span class="wf-url">spotify-landing-clone</span>
+              </div>
+              <div class="wireframe-body">
+                <div class="wf-nav">
+                  <span class="wf-brand"></span>
+                  <span class="wf-links">
+                    <i></i><i></i><i></i>
+                  </span>
+                </div>
+                <div class="wf-hero">
+                  <span class="wf-heading"></span>
+                  <span class="wf-sub"></span>
+                  <span class="wf-cta"></span>
+                </div>
+                <div class="wf-cards">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+            <p class="preview-caption">Responsive Flexbox Layout Wireframe</p>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta-line">
+              <span class="group-index">Project 01</span>
+              <span class="status-badge">Featured</span>
+            </div>
+            <h3 class="project-title">Responsive Spotify Landing Page Clone</h3>
+            <ul class="bullet-list project-bullets">
+              <li>Built using HTML, CSS and Bootstrap.</li>
+              <li>Implemented responsive layouts using Flexbox.</li>
+              <li>Designed a Spotify-inspired user interface.</li>
+            </ul>
+
+            <ul class="tag-list project-tags" aria-label="Technologies used">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Bootstrap</li>
+              <li>Flexbox</li>
+            </ul>
+
+            <div class="project-links">
+              <!-- Replace href with your real GitHub repository URL and remove data-placeholder-link -->
+              <a href="#projects" class="project-link is-placeholder" data-placeholder-link="true"
+                data-placeholder-label="Spotify Clone GitHub Repository URL">
+                GitHub Repository &mdash; <span class="link-note">To be added</span>
+              </a>
+              <!-- Replace href with your real Live Demo URL and remove data-placeholder-link -->
+              <a href="#projects" class="project-link is-placeholder" data-placeholder-link="true"
+                data-placeholder-label="Spotify Clone Live Demo URL">
+                Live Demo &mdash; <span class="link-note">To be added</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Expandable placeholders for future projects -->
+        <div class="projects-future-grid">
+          <!-- Copy this article block in index.html to add new projects -->
+          <article class="project-future">
+            <span class="group-index">Project 02</span>
+            <h3 class="future-title">Future Project Slot</h3>
+            <p class="future-desc">
+              Reserved for an upcoming web development or programming project.
+              Replace this card with project details, technologies, and links once ready.
+            </p>
+          </article>
+
+          <article class="project-future">
+            <span class="group-index">Project 03</span>
+            <h3 class="future-title">Future Project Slot</h3>
+            <p class="future-desc">
+              Duplicate this block in <code>index.html</code> as your portfolio grows
+              with new coursework, hackathon, or personal projects.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Education Section (Featured Degree Card + 2-Column Schooling Row) -->
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index">05 / Education</span>
+          <h2 class="section-title" id="education-heading">Academic Background</h2>
+        </div>
+
+        <article class="edu-primary">
+          <div class="edu-primary-main">
+            <p class="edu-period">2025–2029</p>
+            <h3 class="edu-school">Thakur College of Engineering and Technology</h3>
+            <p class="edu-degree">B.E. in Information Technology</p>
+          </div>
+          <div class="edu-score">
+            <span class="edu-score-value">9.27</span>
+            <span class="edu-score-label">Average GPA &middot; Semesters 1–3</span>
+          </div>
+        </article>
+
+        <!-- Academic Performance subsection: semester-wise GPA -->
+        <div class="academic-performance" aria-labelledby="academic-performance-heading">
+          <div class="gpa-header">
+            <h3 class="gpa-title" id="academic-performance-heading">Academic Performance</h3>
+            <span class="gpa-caption">Semester-wise GPA</span>
+          </div>
+
+          <dl class="gpa-grid">
+            <div class="gpa-item">
+              <dt class="gpa-label">Semester 1</dt>
+              <dd class="gpa-value">9.77</dd>
+            </div>
+            <div class="gpa-item">
+              <dt class="gpa-label">Semester 2</dt>
+              <dd class="gpa-value">8.72</dd>
+            </div>
+            <div class="gpa-item">
+              <dt class="gpa-label">Semester 3</dt>
+              <dd class="gpa-value">9.32</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="edu-secondary-grid">
+          <article class="edu-card">
+            <div class="edu-card-top">
+              <h3 class="edu-card-title">Higher Secondary Certificate (HSC)</h3>
+              <span class="edu-card-score">80.8%</span>
+            </div>
+            <p class="edu-card-school">Kendriya Vidyalaya Bhandup, Mumbai</p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-card-top">
+              <h3 class="edu-card-title">Secondary School Certificate (SSC)</h3>
+              <span class="edu-card-score">89%</span>
+            </div>
+            <p class="edu-card-school">Kendriya Vidyalaya Bhandup, Mumbai</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Subtle Spoken Languages Strip (Distinct from Programming Languages) -->
+    <section class="languages-strip" id="languages" aria-labelledby="languages-heading">
+      <div class="container languages-inner">
+        <h2 class="languages-label" id="languages-heading">Spoken Languages</h2>
+        <ul class="languages-list">
+          <li>English</li>
+          <li class="lang-dot" aria-hidden="true">&middot;</li>
+          <li>Hindi</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section (Two-Column Layout + Functional Mailto & Social Links) -->
+    <section class="section section-band" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <span class="section-index">06 / Contact</span>
+          <h2 class="section-title" id="contact-heading">Get in Touch</h2>
+          <p class="contact-text">
+            Always glad to connect regarding frontend development, learning
+            opportunities, or student tech collaborations. Feel free to send an
+            email directly.
+          </p>
+
+          <div class="contact-actions">
+            <a href="mailto:p.07akumari@gmail.com" class="btn btn-primary">
+              Send an Email
+            </a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="p.07akumari@gmail.com">
+              Copy Email
+            </button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <ul class="contact-list" aria-label="Contact and social profiles">
+          <li>
+            <a href="mailto:p.07akumari@gmail.com" class="contact-row">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">p.07akumari@gmail.com</span>
+              <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://github.com/prachikumari-17" class="contact-row" target="_blank" rel="noopener noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/prachikumari-17</span>
+              <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <li>
+            <a href="https://www.linkedin.com/in/prachi-kumari-8b872a393" class="contact-row" target="_blank"
+              rel="noopener noreferrer">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/prachi-kumari-8b872a393</span>
+              <span class="contact-arrow" aria-hidden="true">&#8599;</span>
+            </a>
+          </li>
+
+          <li>
+            <!-- Replace href with your real LeetCode URL and remove data-placeholder-link -->
+            <a href="#contact" class="contact-row is-placeholder" data-placeholder-link="true"
+              data-placeholder-label="LeetCode profile URL">
+              <span class="contact-label">LeetCode</span>
+              <span class="contact-value">Profile link to be added later</span>
+              <span class="contact-arrow" aria-hidden="true">&mdash;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="current-year">2026</span> Prachi Kumari &middot; Built with HTML5, CSS3 &amp; Vanilla
+        JavaScript.
+      </p>
+      <a href="#home" class="footer-top-link">Back to top <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+
+  <!-- Inline status notice for unconfigured placeholder links -->
+  <p class="toast-notice" id="placeholder-notice" role="status" aria-live="polite" hidden></p>
+
+  <!-- Floating scroll-to-top button (shown after scrolling down) -->
+  <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll back to top" hidden>
+    &uarr;
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
